@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 個人情報・実行結果
+*.csv
+.env
+
+# バックアップ
+*_backup.py

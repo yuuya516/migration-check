@@ -1,0 +1,12 @@
+
+{
+    "database": "migration_check",
+    "source_table": "source_users",
+    "destination_table": "destination_users",
+    "key_column": "user_id",
+    "check_columns": [
+        "user_name",
+        "email",
+        "phone"
+    ]
+}
